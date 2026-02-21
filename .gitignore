@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual env / secrets
+.venv/
+.env
+
+# Logs/runtime
+*.log
+backend.out.log
+backend.err.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
